@@ -6,6 +6,7 @@ IN SONARQUBE DASHBOARD IF WE DON'T SEE ANY OPTION LIKE SET-UP WEBHOOKS JUST NAVI
 http://OUR-SERVER-IP:9000/admin/webhooks
 
 ADD JENKINS URL LIKE BELOW FORMAT:
+
 http://<JENKINS_IP>:8080/sonarqube-webhook/
 
 # Getting Started with Create React App
