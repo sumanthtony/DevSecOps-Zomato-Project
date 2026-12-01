@@ -5,6 +5,9 @@ http://OUR-SERVER-IP:9000/account/security
 IN SONARQUBE DASHBOARD IF WE DON'T SEE ANY OPTION LIKE SET-UP WEBHOOKS JUST NAVIGATE TO THIS PATH TO GET IT DIRECTLY
 http://OUR-SERVER-IP:9000/admin/webhooks
 
+ADD JENKINS URL LIKE BELOW FORMAT:
+http://<JENKINS_IP>:8080/sonarqube-webhook/
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
