@@ -2,6 +2,9 @@
 IN SONARQUBE DASHBOARD IF WE DON'T SEE ANY OPTION LIKE GENERATE TOKEN JUST NAVIGATE TO THIS PATH TO GET IT DIRECTLY:
 http://OUR-SERVER-IP:9000/account/security
 
+IN SONARQUBE DASHBOARD IF WE DON'T SEE ANY OPTION LIKE SET-UP WEBHOOKS JUST NAVIGATE TO THIS PATH TO GET IT DIRECTLY
+http://44.222.251.71:9000/admin/webhooks
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
