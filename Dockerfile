@@ -6,7 +6,7 @@ COPY . .
 RUN npm run build
 
 # Stage 2: Production
-FROM node:20-slim AS AS final
+FROM node:20-slim AS final
 WORKDIR /app
 COPY --from=builder /app/build ./build
 COPY package*.json ./
