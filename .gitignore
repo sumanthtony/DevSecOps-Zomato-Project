@@ -1,0 +1,9 @@
+node_modules/
+build/
+dist/
+.env
+trivyfs.txt
+dependency-check-report.*
+.scannerwork/
+npm-debug.log*
+.DS_Store

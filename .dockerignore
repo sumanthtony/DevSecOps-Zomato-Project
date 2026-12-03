@@ -1,4 +1,5 @@
 node_modules
+build
 .git
 trivyfs.txt
 dependency-check-report.*
