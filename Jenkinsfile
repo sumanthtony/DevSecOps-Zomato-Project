@@ -41,7 +41,7 @@ pipeline {
         }
         stage("OWASP Dependency Check"){
             steps{
-                dependencyCheck additionalArguments: '--scan ./ --disableYarnAudit --disableNodeAudit',
+                dependencyCheck additionalArguments: '--scan ./ --exclude "**/node_modules/**" -f XML --noupdate',
                         nvdCredentialsId: 'nvd-api-key',
                         odcInstallation: 'dp-check'
                 dependencyCheckPublisher pattern: '**/dependency-check-report.xml'
