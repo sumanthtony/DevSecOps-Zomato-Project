@@ -1,4 +1,4 @@
-FROM node:16-slim AS builder
+FROM node:20-slim AS builder
 WORKDIR /app
 COPY package*.json ./
 RUN npm install
@@ -6,7 +6,7 @@ COPY . .
 RUN npm run build
 
 # Stage 2: Production
-FROM builder AS final
+FROM node:20-slim AS AS final
 WORKDIR /app
 COPY --from=builder /app/build ./build
 COPY package*.json ./
