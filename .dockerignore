@@ -1,0 +1,4 @@
+node_modules
+.git
+trivyfs.txt
+dependency-check-report.*
